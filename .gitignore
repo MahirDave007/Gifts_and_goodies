@@ -1,0 +1,13 @@
+# Ignore raw source assets (since they are copied to assets/ with better names)
+/images and videos/
+
+# OS specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
